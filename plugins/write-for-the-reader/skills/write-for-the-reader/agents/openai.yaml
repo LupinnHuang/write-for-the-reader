@@ -1,0 +1,7 @@
+interface:
+  display_name: "为读者写清楚"
+  short_description: "按读者的需要组织回答，讲清依据和下一步，交付前核实结果、删去空话"
+  default_prompt: "请用 $write-for-the-reader 改写这段说明，让第一次接手的人知道接下来该做什么、怎样判断做对了。"
+
+policy:
+  allow_implicit_invocation: true
