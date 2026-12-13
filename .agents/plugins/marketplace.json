@@ -1,0 +1,20 @@
+{
+  "name": "reader-tools",
+  "interface": {
+    "displayName": "Reader Tools"
+  },
+  "plugins": [
+    {
+      "name": "write-for-the-reader",
+      "source": {
+        "source": "local",
+        "path": "./plugins/write-for-the-reader"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
