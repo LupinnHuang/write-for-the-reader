@@ -1,0 +1,37 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "write-for-the-reader",
+  "version": "1.0.0",
+  "description": "为读者写清楚。A reader-first writing skill for clear explanations, decisions and handoffs.",
+  "author": {
+    "name": "LupinnHuang",
+    "url": "https://github.com/LupinnHuang"
+  },
+  "repository": "https://github.com/LupinnHuang/write-for-the-reader",
+  "license": "MIT",
+  "keywords": [
+    "writing",
+    "editing",
+    "plain-language",
+    "chinese",
+    "agent-skills"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "为读者写清楚",
+        "shortDescription": "把重点、依据和下一步写给真正要用这份内容的人。",
+        "longDescription": "把散乱的材料改成读者能直接使用的说明。讲新知识时补足关键推理，做交接时交代行动和验证方法，报告结果时区分事实、推断和仍待确认的部分。",
+        "developerName": "LupinnHuang",
+        "category": "Productivity",
+        "websiteURL": "https://github.com/LupinnHuang/write-for-the-reader",
+        "defaultPrompt": [
+          "把这段讨论整理成给新同事的交接说明。",
+          "改写这份进度报告，让负责人知道能否按时交付。",
+          "用初学者能听懂的例子解释这个概念。"
+        ],
+        "brandColor": "#12665A"
+      }
+    }
+  }
+}
